@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset ="UTF-8">
+        <link rel ="stylesheet" href="css/reset.css">
+        <link rel ="stylesheet" href="css/style.css">
+        <title>HTML/CSSの復習|文章</title>
+    </head>
+    <body id="top_page">
+        <!-- 非JavaScript対応メッセージ -->
+        <noscript>
+            <div style="
+                background: #ffdddd;
+                border: 2px solid #ff5555;
+                padding: 15px;
+                font-weight: bold;
+                color: #a00000;
+              ">
+              このサイトを利用するには JavaScript を有効にしてください。
+            </div>
+        </noscript>
+
+        <header>
+            <h1>HTML/CSSの復習</h1>
+            <p id="current_datetime"></p>
+        </header>
+        <div class="layoutWrap">
+            <main>
+                <h2>HTML/CSSの復習</h2>
+                <p class="greeting"></p>
+                <p>apachaiHopachai</p>
+            </main>
+            <aside>
+                <h3>各ページへのリンク</h3>
+                    <ul>
+                        <li><a href="index.html" style="color:red;">文章</a></li>
+                <br>
+                        <li><a href="image.html" style="color:blue">トランプの裏面</a></li>
+                <br>
+                        <li><a href="table.html" style="color:green">九九表九九表九九表</a></li>
+                <br>
+                        <li><a href="put_cards.html" style="color:purple">royal straight flush</a></li>
+                    </ul>
+            </aside>
+        </div>
+
+        <label>
+        テーマ選択：
+        <select id="themeSelect">
+            <option value="light">ライト</option>
+            <option value="dark">ダーク</option>
+            <option value="blue">ブルー</option>
+        </select>
+        </label>
+        
+        <footer>
+            <p><small>apachai</small>Hopachai</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

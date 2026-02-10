@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset ="UTF-8">
+        <link rel ="stylesheet" href="css/reset.css">
+        <link rel ="stylesheet" href="css/style.css">
+        <title>HTML/CSSの復習|画像</title>
+    </head>
+    <body id="image_page">
+        <header>
+            <h1>HTML/CSSの復習</h1>
+        </header>
+        <div class="layoutWrap">
+            <main>
+                <h2>トランプの画像</h2>
+                <div id="card-area">
+                    <img id="aaa" src="img/Img_cardDeck/card_back.png" alt="">
+                </div>
+            </main>
+            <aside>
+                <h3>各ページへのリンク</h3>
+                    <ul>
+                        <li><a href="index.html" style="color:red;">文章</text-decoration></li>
+                <br>
+                        <li><a href="image.html" style="color:blue">トランプの裏面</li>
+                <br>
+                        <li><a href="table.html" style="color:green">九九表九九表九九表</li>
+                <br>
+                        <li><a href="put_cards.html" style="color:purple">royal straight flush</li>
+                    </ul>
+            </aside>
+        </div>
+        <footer>
+            <p><small>apachai</small>Hopachai</p>
+        </footer>
+        <script src="script.js"></script>
+         <!-- <script>
+            'use strict';
+            const card_Mark = ["spade", "heart", "diamond", "club"];
+            const card_Number = Array.from({ length: 13 }, (_, i) => i + 1);
+            console.log(card_Number);
+            const container = document.getElementById("card-area");
+
+            for (let m = 0; m < card_Mark.length; m++) {
+                    const row = document.createElement("div");
+                    row.classList.add("card-row");
+
+
+                for (let n = 0; n < card_Number.length; n++) {
+                    const mark = card_Mark[m];
+                    const number = card_Number[n];
+
+                    // 数字を2桁にゼロ埋め（1 → "01", 8 → "08"）
+                    const numStr = String(number).padStart(2, "0");
+                    const fileName = `card_${mark}_${numStr}.png`;
+
+                    const img = document.createElement("img");
+                    img.src = `img/Img_cardDeck/${fileName}`;
+                    img.alt = `${mark} ${number}`;
+                    console.log(img);
+                    // ↓親のdivタグの子要素としてimgタグを追加している↓
+                    container.appendChild(img);
+                }
+            }
+         </script> -->
+
+    </body>
+</html>

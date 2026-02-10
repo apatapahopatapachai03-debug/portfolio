@@ -1,0 +1,110 @@
+@charset "utf-8";
+
+body {
+    background-color: bisque;
+    transition: background-color 0.3s, color 0.3s;
+}
+.showHandsArea ul{
+    display:flex;
+    justify-content: center;
+    gap: 30px;
+}
+img {
+    width: 100px;
+    height: 150px;
+}
+header {
+    text-align: center;
+}
+footer {
+    text-align: center;
+}
+.layoutWrap {
+    display: flex;
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto 50px;
+    justify-content: space-between;
+}
+main {
+    flex-basis: 920px;
+    background-color: rgba(139, 25, 215, 0.5);
+}
+aside {
+    flex-basis: 284px;
+    border: 1px solid #000000;
+    border-radius: 8px;
+}
+aside h3 {
+    text-align: center;
+    margin: 0;
+    padding: 8px 0;
+    border-bottom: 1px solid #000000;
+}
+aside ul {
+    list-style-position: inside;
+    list-style-type: disc;
+    padding: 4px 2px;
+}
+
+/* ↓以下JavaScriptのおさらい課題 */
+
+/* ===== クッキー対応テーマ変更用の定義 ===== */
+/* 各テーマ */
+body.theme-light {
+  background: #ffffff;
+  color: #000000;
+}
+
+body.theme-dark {
+  background: #222;
+  color: #ffffff;
+}
+
+body.theme-normal {
+  background: #e6f0ff;
+  color: #003366;
+}
+
+
+
+h2 {
+    text-align: center;
+}
+#card-area {
+    padding: 8px;
+}
+/* image_page用 */
+/* ↓JSで追加したimgタグ及びdivタグのクラス用↓ */
+  .card-row {
+    display: flex;
+    margin-bottom: 10px;
+  }
+
+  .card-row img {
+    width: 60px;
+    margin-right: 4px;
+  }
+  /* ↑---------------------↑ */
+
+  /* ↓テーブルページ用↓ */
+table {
+  border-collapse: separate;
+  border-spacing: 10px; /* 横10px・縦10px */
+  text-align: right;
+}
+table th:first-child,
+table td:first-child {
+  text-align: center;
+}
+
+/* top_page用 */
+.greeting {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+
+

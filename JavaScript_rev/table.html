@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset ="UTF-8">
+        <link rel ="stylesheet" href="css/reset.css">
+        <link rel ="stylesheet" href="css/style.css">
+        <title>HTML/CSSの復習|表</title>
+    </head>
+    <body id="body_page">
+        <header>
+            <h1>HTML/CSSの復習</h1>
+        </header>
+        <div class="layoutWrap">
+            <main>
+                <h2>九九表</h2>
+                <table>
+                    <thead>
+                        <tr><th>かけられる数</th><th>１の段</th><th>２の段</th><th>３の段</th><th>４の段</th><th>５の段</th><th>６の段</th><th>７の段</th><th>８の段</th><th>９の段</th></tr>
+                    </thead>
+                    <tbody>
+                        <!-- <tr><td>１</td><td>１</td><td>２</td><td>３</td><td>４</td><td>５</td><td>６</td><td>７</td><td>８</td><td>９</td></tr>
+                        <tr><td>２</td><td>２</td><td>４</td><td>６</td><td>８</td><td>１０</td><td>１２</td><td>１４</td><td>１６</td><td>１８</td></tr>
+                        <tr><td>３</td><td>３</td><td>６</td><td>９</td><td>１２</td><td>１５</td><td>１８</td><td>２１</td><td>２４</td><td>２７</td></tr>
+                        <tr><td>４</td><td>４</td><td>８</td><td>１２</td><td>１６</td><td>２０</td><td>２４</td><td>２８</td><td>３２</td><td>３６</td></tr>
+                        <tr><td>５</td><td>５</td><td>１０</td><td>１５</td><td>２０</td><td>２５</td><td>３０</td><td>３５</td><td>４０</td><td>４５</td></tr>
+                        <tr><td>６</td><td>６</td><td>１２</td><td>１８</td><td>２４</td><td>３０</td><td>３６</td><td>４２</td><td>４８</td><td>５４</td></tr>
+                        <tr><td>７</td><td>７</td><td>１４</td><td>２１</td><td>２８</td><td>３５</td><td>４２</td><td>４９</td><td>５６</td><td>６３</td></tr>
+                        <tr><td>８</td><td>８</td><td>１６</td><td>２４</td><td>３２</td><td>４０</td><td>４８</td><td>５６</td><td>６４</td><td>７２</td></tr>
+                        <tr><td>９</td><td>９</td><td>１８</td><td>２７</td><td>３６</td><td>４５</td><td>５４</td><td>６３</td><td>７２</td><td>８１</td></tr> -->
+                    </tbody>
+                </table>
+            </main>
+            <aside>
+                <h3>各ページへのリンク</h3>
+                    <ul>
+                        <li><a href="index.html" style="color:red;">文章</text-decoration></li>
+                <br>
+                        <li><a href="image.html" style="color:blue">トランプの裏面</text-decoration></li>
+                <br>
+                        <li><a href="table.html" style="color:green">九九表九九表九九表</li>
+                <br>
+                        <li><a href="put_cards.html" style="color:purple">royal straight flush</li>
+                    </ul>
+            </aside>
+        </div>
+        <footer>
+            <p><small>apachai</small>Hopachai</p>
+        </footer>
+                <script src="script.js"></script>
+                 <!-- <script>
+                    'use strict';
+
+                // 処理の流れ確認用
+                for (let o = 1; o <= 9; o++) {
+                    console.log(`--- ${o} の段を作成開始 ---`);
+
+                    let row = "<tr>";
+                    console.log(`初期 row: ${row}`);
+
+                    for (let i = 1; i <= 9; i++) {
+                        const cell = `<td>${o * i}</td>`;
+                        console.log(`  i=${i} のとき cell = ${cell}`);
+
+                        row += cell;
+                        console.log(`  row に追加後: ${row}`);
+                    }
+
+                    row += "</tr>";
+                    console.log(`完成 row: ${row}`);
+
+                    document.querySelector("tbody").insertAdjacentHTML("beforeend", row);
+                }
+                 </script> -->
+    </body>
+</html>
